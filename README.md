@@ -331,3 +331,5 @@ Website: <https://kickingkeys.github.io/2026-reads/>
 - [What failure looks like (Paul Christiano, LessWrong)](https://www.lesswrong.com/posts/HBxe6wdjxK239zajf/what-failure-looks-like)
 
 ## December
+- [PenGPT: A Generative Transformer for Handwriting and Sketches (Sam Greydanus)](https://greydanus.github.io/2026/11/12/pengpt/)
+- [Code as Pixels: Language Model Programs for Better Image Diffusion](https://hongyang-du.github.io/code_as_pixels/)
