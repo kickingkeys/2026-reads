@@ -333,3 +333,4 @@ Website: <https://kickingkeys.github.io/2026-reads/>
 ## December
 - [PenGPT: A Generative Transformer for Handwriting and Sketches (Sam Greydanus)](https://greydanus.github.io/2026/11/12/pengpt/)
 - [Code as Pixels: Language Model Programs for Better Image Diffusion](https://hongyang-du.github.io/code_as_pixels/)
+- [Interpretability team priorities update (Anthropic, Jack Lindsey)](https://transformer-circuits.pub/2026/priorities-update/index.html)
