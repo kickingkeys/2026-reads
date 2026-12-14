@@ -335,3 +335,4 @@ Website: <https://kickingkeys.github.io/2026-reads/>
 - [Code as Pixels: Language Model Programs for Better Image Diffusion](https://hongyang-du.github.io/code_as_pixels/)
 - [Interpretability team priorities update (Anthropic, Jack Lindsey)](https://transformer-circuits.pub/2026/priorities-update/index.html)
 - [Delightful Policy Gradient](https://arxiv.org/abs/2603.14608)
+- [I Enrolled an A.I. Agent in College. It Just Graduated. (NYT Opinion)](https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html)
