@@ -336,3 +336,4 @@ Website: <https://kickingkeys.github.io/2026-reads/>
 - [Interpretability team priorities update (Anthropic, Jack Lindsey)](https://transformer-circuits.pub/2026/priorities-update/index.html)
 - [Delightful Policy Gradient](https://arxiv.org/abs/2603.14608)
 - [I Enrolled an A.I. Agent in College. It Just Graduated. (NYT Opinion)](https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html)
+- [Language models trained to forecast can generate alpha (Fundamental Research Labs)](https://fundamentalresearchlabs.com/research/catalyst-forecast-training)
