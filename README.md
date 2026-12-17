@@ -339,3 +339,4 @@ Website: <https://kickingkeys.github.io/2026-reads/>
 - [Language models trained to forecast can generate alpha (Fundamental Research Labs)](https://fundamentalresearchlabs.com/research/catalyst-forecast-training)
 - [Meet the Anthrobots: a new living entity with much to teach us (Michael Levin)](https://thoughtforms.life/meet-the-anthrobots-a-new-living-entity-with-much-to-teach-us/)
 - [Adapting the Process of Adaptation: Darwinian, Lamarckian, and Agent-Directed Evolution in AI (Lo & Zhao)](https://arxiv.org/abs/2611.07048)
+- [CS 221M: Mechanistic Interpretability (Stanford course)](https://cs221m.github.io/)
