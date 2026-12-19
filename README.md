@@ -340,3 +340,4 @@ Website: <https://kickingkeys.github.io/2026-reads/>
 - [Meet the Anthrobots: a new living entity with much to teach us (Michael Levin)](https://thoughtforms.life/meet-the-anthrobots-a-new-living-entity-with-much-to-teach-us/)
 - [Adapting the Process of Adaptation: Darwinian, Lamarckian, and Agent-Directed Evolution in AI (Lo & Zhao)](https://arxiv.org/abs/2611.07048)
 - [CS 221M: Mechanistic Interpretability (Stanford course)](https://cs221m.github.io/)
+- [Anthropic & OpenAI should release their secret internal models (Dwarkesh Patel)](https://www.dwarkesh.com/p/no-internal-external-gap)
