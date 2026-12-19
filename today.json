@@ -1,6 +1,6 @@
 {
   "month": "December",
-  "total": 10,
+  "total": 11,
   "items": [
     {"t": "PenGPT: A Generative Transformer for Handwriting and Sketches (Sam Greydanus)", "u": "https://greydanus.github.io/2026/11/12/pengpt/"},
     {"t": "Code as Pixels: Language Model Programs for Better Image Diffusion", "u": "https://hongyang-du.github.io/code_as_pixels/"},
@@ -11,6 +11,7 @@
     {"t": "Meet the Anthrobots: a new living entity with much to teach us (Michael Levin)", "u": "https://thoughtforms.life/meet-the-anthrobots-a-new-living-entity-with-much-to-teach-us/"},
     {"t": "Adapting the Process of Adaptation: Darwinian, Lamarckian, and Agent-Directed Evolution in AI (Lo & Zhao)", "u": "https://arxiv.org/abs/2611.07048"},
     {"t": "CS 221M: Mechanistic Interpretability (Stanford course)", "u": "https://cs221m.github.io/"},
-    {"t": "Anthropic & OpenAI should release their secret internal models (Dwarkesh Patel)", "u": "https://www.dwarkesh.com/p/no-internal-external-gap"}
+    {"t": "Anthropic & OpenAI should release their secret internal models (Dwarkesh Patel)", "u": "https://www.dwarkesh.com/p/no-internal-external-gap"},
+    {"t": "Anthropic’s guardrails against open science will rapidly increase AI risk (Nathan Lambert, Interconnects)", "u": "https://www.interconnects.ai/p/anthropics-guardrails-against-open"}
   ]
 }

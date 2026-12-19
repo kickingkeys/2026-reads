@@ -341,3 +341,4 @@ Website: <https://kickingkeys.github.io/2026-reads/>
 - [Adapting the Process of Adaptation: Darwinian, Lamarckian, and Agent-Directed Evolution in AI (Lo & Zhao)](https://arxiv.org/abs/2611.07048)
 - [CS 221M: Mechanistic Interpretability (Stanford course)](https://cs221m.github.io/)
 - [Anthropic & OpenAI should release their secret internal models (Dwarkesh Patel)](https://www.dwarkesh.com/p/no-internal-external-gap)
+- [Anthropic’s guardrails against open science will rapidly increase AI risk (Nathan Lambert, Interconnects)](https://www.interconnects.ai/p/anthropics-guardrails-against-open)
