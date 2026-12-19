@@ -1,6 +1,6 @@
 {
   "month": "December",
-  "total": 11,
+  "total": 12,
   "items": [
     {"t": "PenGPT: A Generative Transformer for Handwriting and Sketches (Sam Greydanus)", "u": "https://greydanus.github.io/2026/11/12/pengpt/"},
     {"t": "Code as Pixels: Language Model Programs for Better Image Diffusion", "u": "https://hongyang-du.github.io/code_as_pixels/"},
@@ -12,6 +12,7 @@
     {"t": "Adapting the Process of Adaptation: Darwinian, Lamarckian, and Agent-Directed Evolution in AI (Lo & Zhao)", "u": "https://arxiv.org/abs/2611.07048"},
     {"t": "CS 221M: Mechanistic Interpretability (Stanford course)", "u": "https://cs221m.github.io/"},
     {"t": "Anthropic & OpenAI should release their secret internal models (Dwarkesh Patel)", "u": "https://www.dwarkesh.com/p/no-internal-external-gap"},
-    {"t": "Anthropic’s guardrails against open science will rapidly increase AI risk (Nathan Lambert, Interconnects)", "u": "https://www.interconnects.ai/p/anthropics-guardrails-against-open"}
+    {"t": "Anthropic’s guardrails against open science will rapidly increase AI risk (Nathan Lambert, Interconnects)", "u": "https://www.interconnects.ai/p/anthropics-guardrails-against-open"},
+    {"t": "AI 10X acceleration in 2027 (Elad Gil)", "u": "https://x.com/eladgil/status/2133665154470683001"}
   ]
 }

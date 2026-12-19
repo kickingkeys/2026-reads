@@ -342,3 +342,4 @@ Website: <https://kickingkeys.github.io/2026-reads/>
 - [CS 221M: Mechanistic Interpretability (Stanford course)](https://cs221m.github.io/)
 - [Anthropic & OpenAI should release their secret internal models (Dwarkesh Patel)](https://www.dwarkesh.com/p/no-internal-external-gap)
 - [Anthropic’s guardrails against open science will rapidly increase AI risk (Nathan Lambert, Interconnects)](https://www.interconnects.ai/p/anthropics-guardrails-against-open)
+- [AI 10X acceleration in 2027 (Elad Gil)](https://x.com/eladgil/status/2133665154470683001)
