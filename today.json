@@ -1,6 +1,6 @@
 {
   "month": "December",
-  "total": 12,
+  "total": 13,
   "items": [
     {"t": "PenGPT: A Generative Transformer for Handwriting and Sketches (Sam Greydanus)", "u": "https://greydanus.github.io/2026/11/12/pengpt/"},
     {"t": "Code as Pixels: Language Model Programs for Better Image Diffusion", "u": "https://hongyang-du.github.io/code_as_pixels/"},
@@ -13,6 +13,7 @@
     {"t": "CS 221M: Mechanistic Interpretability (Stanford course)", "u": "https://cs221m.github.io/"},
     {"t": "Anthropic & OpenAI should release their secret internal models (Dwarkesh Patel)", "u": "https://www.dwarkesh.com/p/no-internal-external-gap"},
     {"t": "Anthropic’s guardrails against open science will rapidly increase AI risk (Nathan Lambert, Interconnects)", "u": "https://www.interconnects.ai/p/anthropics-guardrails-against-open"},
-    {"t": "AI 10X acceleration in 2027 (Elad Gil)", "u": "https://x.com/eladgil/status/2133665154470683001"}
+    {"t": "AI 10X acceleration in 2027 (Elad Gil)", "u": "https://x.com/eladgil/status/2133665154470683001"},
+    {"t": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer (Google Research)", "u": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/"}
   ]
 }
