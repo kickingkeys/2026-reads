@@ -344,3 +344,4 @@ Website: <https://kickingkeys.github.io/2026-reads/>
 - [Anthropic’s guardrails against open science will rapidly increase AI risk (Nathan Lambert, Interconnects)](https://www.interconnects.ai/p/anthropics-guardrails-against-open)
 - [AI 10X acceleration in 2027 (Elad Gil)](https://x.com/eladgil/status/2133665154470683001)
 - [Beyond the bottleneck: Rapid AI prototyping with Model Specializer (Google Research)](https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/)
+- [Training a Text-to-Image Model from Scratch (DiffSynth-Studio)](https://diffsynth-studio-doc.readthedocs.io/en/latest/Research_Tutorial/train_from_scratch.html)
