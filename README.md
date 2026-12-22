@@ -346,3 +346,4 @@ Website: <https://kickingkeys.github.io/2026-reads/>
 - [Beyond the bottleneck: Rapid AI prototyping with Model Specializer (Google Research)](https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/)
 - [Training a Text-to-Image Model from Scratch (DiffSynth-Studio)](https://diffsynth-studio-doc.readthedocs.io/en/latest/Research_Tutorial/train_from_scratch.html)
 - [2027 predictions (Andrew Pignanelli)](https://x.com/ndrewpignanelli/status/2135433691468050447)
+- [Augmentation or Erosion? Regulating Cognitive Offloading in Generative AI-Supported STEM Learning (Nakamura, Educational Psychology Review)](https://link.springer.com/article/10.1007/s10648-026-10224-6)
