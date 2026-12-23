@@ -1,6 +1,6 @@
 {
   "month": "December",
-  "total": 23,
+  "total": 24,
   "items": [
     {"t": "PenGPT: A Generative Transformer for Handwriting and Sketches (Sam Greydanus)", "u": "https://greydanus.github.io/2026/11/12/pengpt/"},
     {"t": "Code as Pixels: Language Model Programs for Better Image Diffusion", "u": "https://hongyang-du.github.io/code_as_pixels/"},
@@ -24,6 +24,7 @@
     {"t": "Auto Ontology: semantic, graph-based reasoning layers over data (NVIDIA, GitHub)", "u": "https://github.com/NVIDIA/auto-ontology"},
     {"t": "MeMo: Memory as a Model", "u": "https://huggingface.co/papers/2605.15156"},
     {"t": "Capabilities, replacement, and power (Ben Golub)", "u": "https://eigenthoughts.substack.com/p/capabilities-replacement-and-power"},
-    {"t": "Study may explain how the adult brain can learn new information quickly (MIT News)", "u": "https://news.mit.edu/2026/study-may-explain-how-adult-brain-can-learn-new-information-quickly-1223"}
+    {"t": "Study may explain how the adult brain can learn new information quickly (MIT News)", "u": "https://news.mit.edu/2026/study-may-explain-how-adult-brain-can-learn-new-information-quickly-1223"},
+    {"t": "Tendencies, Consequences, and Counter-Tendencies of Artificially Intelligent Capital (Jasper Bernes)", "u": "https://jasperbernes.substack.com/p/tendencies-consequences-and-counter"}
   ]
 }
