@@ -347,3 +347,4 @@ Website: <https://kickingkeys.github.io/2026-reads/>
 - [Training a Text-to-Image Model from Scratch (DiffSynth-Studio)](https://diffsynth-studio-doc.readthedocs.io/en/latest/Research_Tutorial/train_from_scratch.html)
 - [2027 predictions (Andrew Pignanelli)](https://x.com/ndrewpignanelli/status/2135433691468050447)
 - [Augmentation or Erosion? Regulating Cognitive Offloading in Generative AI-Supported STEM Learning (Nakamura, Educational Psychology Review)](https://link.springer.com/article/10.1007/s10648-026-10224-6)
+- [The Archaeology of Agents, with Max Bittker (AI Design Field Guide)](https://www.aidesignfieldguide.com/articles/max-bittker)
