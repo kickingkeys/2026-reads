@@ -348,3 +348,4 @@ Website: <https://kickingkeys.github.io/2026-reads/>
 - [2027 predictions (Andrew Pignanelli)](https://x.com/ndrewpignanelli/status/2135433691468050447)
 - [Augmentation or Erosion? Regulating Cognitive Offloading in Generative AI-Supported STEM Learning (Nakamura, Educational Psychology Review)](https://link.springer.com/article/10.1007/s10648-026-10224-6)
 - [The Archaeology of Agents, with Max Bittker (AI Design Field Guide)](https://www.aidesignfieldguide.com/articles/max-bittker)
+- [Measuring and Improving Drawing Abilities in Vision-Language Models through the Lens of Human Cognition](https://potpov.github.io/vlm-drawing/)
