@@ -349,3 +349,6 @@ Website: <https://kickingkeys.github.io/2026-reads/>
 - [Augmentation or Erosion? Regulating Cognitive Offloading in Generative AI-Supported STEM Learning (Nakamura, Educational Psychology Review)](https://link.springer.com/article/10.1007/s10648-026-10224-6)
 - [The Archaeology of Agents, with Max Bittker (AI Design Field Guide)](https://www.aidesignfieldguide.com/articles/max-bittker)
 - [Measuring and Improving Drawing Abilities in Vision-Language Models through the Lens of Human Cognition](https://potpov.github.io/vlm-drawing/)
+- [Why There Are Complementary Learning Systems in the Hippocampus and Neocortex (McClelland, McNaughton & O'Reilly, 1995)](https://stanford.edu/~jlmcc/papers/McCMcNaughtonOReilly95.pdf)
+- [Auto Ontology: semantic, graph-based reasoning layers over data (NVIDIA, GitHub)](https://github.com/NVIDIA/auto-ontology)
+- [MeMo: Memory as a Model](https://huggingface.co/papers/2605.15156)

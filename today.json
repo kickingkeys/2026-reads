@@ -1,6 +1,6 @@
 {
   "month": "December",
-  "total": 18,
+  "total": 21,
   "items": [
     {"t": "PenGPT: A Generative Transformer for Handwriting and Sketches (Sam Greydanus)", "u": "https://greydanus.github.io/2026/11/12/pengpt/"},
     {"t": "Code as Pixels: Language Model Programs for Better Image Diffusion", "u": "https://hongyang-du.github.io/code_as_pixels/"},
@@ -19,6 +19,9 @@
     {"t": "2027 predictions (Andrew Pignanelli)", "u": "https://x.com/ndrewpignanelli/status/2135433691468050447"},
     {"t": "Augmentation or Erosion? Regulating Cognitive Offloading in Generative AI-Supported STEM Learning (Nakamura, Educational Psychology Review)", "u": "https://link.springer.com/article/10.1007/s10648-026-10224-6"},
     {"t": "The Archaeology of Agents, with Max Bittker (AI Design Field Guide)", "u": "https://www.aidesignfieldguide.com/articles/max-bittker"},
-    {"t": "Measuring and Improving Drawing Abilities in Vision-Language Models through the Lens of Human Cognition", "u": "https://potpov.github.io/vlm-drawing/"}
+    {"t": "Measuring and Improving Drawing Abilities in Vision-Language Models through the Lens of Human Cognition", "u": "https://potpov.github.io/vlm-drawing/"},
+    {"t": "Why There Are Complementary Learning Systems in the Hippocampus and Neocortex (McClelland, McNaughton & O'Reilly, 1995)", "u": "https://stanford.edu/~jlmcc/papers/McCMcNaughtonOReilly95.pdf"},
+    {"t": "Auto Ontology: semantic, graph-based reasoning layers over data (NVIDIA, GitHub)", "u": "https://github.com/NVIDIA/auto-ontology"},
+    {"t": "MeMo: Memory as a Model", "u": "https://huggingface.co/papers/2605.15156"}
   ]
 }
