@@ -352,3 +352,4 @@ Website: <https://kickingkeys.github.io/2026-reads/>
 - [Why There Are Complementary Learning Systems in the Hippocampus and Neocortex (McClelland, McNaughton & O'Reilly, 1995)](https://stanford.edu/~jlmcc/papers/McCMcNaughtonOReilly95.pdf)
 - [Auto Ontology: semantic, graph-based reasoning layers over data (NVIDIA, GitHub)](https://github.com/NVIDIA/auto-ontology)
 - [MeMo: Memory as a Model](https://huggingface.co/papers/2605.15156)
+- [Capabilities, replacement, and power (Ben Golub)](https://eigenthoughts.substack.com/p/capabilities-replacement-and-power)
