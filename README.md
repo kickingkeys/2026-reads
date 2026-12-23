@@ -353,3 +353,4 @@ Website: <https://kickingkeys.github.io/2026-reads/>
 - [Auto Ontology: semantic, graph-based reasoning layers over data (NVIDIA, GitHub)](https://github.com/NVIDIA/auto-ontology)
 - [MeMo: Memory as a Model](https://huggingface.co/papers/2605.15156)
 - [Capabilities, replacement, and power (Ben Golub)](https://eigenthoughts.substack.com/p/capabilities-replacement-and-power)
+- [Study may explain how the adult brain can learn new information quickly (MIT News)](https://news.mit.edu/2026/study-may-explain-how-adult-brain-can-learn-new-information-quickly-1223)
