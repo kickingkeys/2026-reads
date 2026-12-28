@@ -357,3 +357,4 @@ Website: <https://kickingkeys.github.io/2026-reads/>
 - [Tendencies, Consequences, and Counter-Tendencies of Artificially Intelligent Capital (Jasper Bernes)](https://jasperbernes.substack.com/p/tendencies-consequences-and-counter)
 - [Intelligence as a Resource (Sébastien Krier, Google DeepMind)](https://arxiv.org/abs/2612.04545)
 - [End Of An Era (Steve Troughton-Smith)](https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era)
+- [On why horses stopped working (Kamil Kovar)](https://kamilkovar.substack.com/p/on-why-horses-stopped-working)
