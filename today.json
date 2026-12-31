@@ -1,6 +1,6 @@
 {
   "month": "December",
-  "total": 27,
+  "total": 28,
   "items": [
     {"t": "PenGPT: A Generative Transformer for Handwriting and Sketches (Sam Greydanus)", "u": "https://greydanus.github.io/2026/11/12/pengpt/"},
     {"t": "Code as Pixels: Language Model Programs for Better Image Diffusion", "u": "https://hongyang-du.github.io/code_as_pixels/"},
@@ -28,6 +28,7 @@
     {"t": "Tendencies, Consequences, and Counter-Tendencies of Artificially Intelligent Capital (Jasper Bernes)", "u": "https://jasperbernes.substack.com/p/tendencies-consequences-and-counter"},
     {"t": "Intelligence as a Resource (Sébastien Krier, Google DeepMind)", "u": "https://arxiv.org/abs/2612.04545"},
     {"t": "End Of An Era (Steve Troughton-Smith)", "u": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era"},
-    {"t": "On why horses stopped working (Kamil Kovar)", "u": "https://kamilkovar.substack.com/p/on-why-horses-stopped-working"}
+    {"t": "On why horses stopped working (Kamil Kovar)", "u": "https://kamilkovar.substack.com/p/on-why-horses-stopped-working"},
+    {"t": "Beating Neural Nets with Code (Jiayi Weng)", "u": "https://trinkle23897.github.io/beating-neural-nets/"}
   ]
 }
