@@ -360,3 +360,6 @@ Website: <https://kickingkeys.github.io/2026-reads/>
 - [On why horses stopped working (Kamil Kovar)](https://kamilkovar.substack.com/p/on-why-horses-stopped-working)
 - [Beating Neural Nets with Code (Jiayi Weng)](https://trinkle23897.github.io/beating-neural-nets/)
 - [What Do People Do All Day? (Bryan Cantrill)](https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/)
+
+## January 2027
+- [100% organic artesian advertising (Raphael Dixon)](https://raphdixon.substack.com/p/100-organic-artesian-advertising)
