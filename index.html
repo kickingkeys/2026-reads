@@ -36,6 +36,7 @@
     color: #2a2a2a; text-decoration: none; cursor: pointer;
   }
   .nav-logo em { font-style: italic; }
+  .nav-icons a.nav-year { font-family: 'Instrument Serif', serif; font-style: italic; font-size: 1.05rem; line-height: 1; text-decoration: none; }
   .nav-icons { margin-left: auto; display: flex; align-items: center; gap: 16px; }
   .nav-icons a { display: flex; align-items: center; color: #999; transition: color 0.2s; }
   .nav-icons a:hover { color: #2a2a2a; }
@@ -511,6 +512,7 @@
 <nav class="navbar">
   <a class="nav-logo" id="nav-logo">2026 <em>Reads</em></a>
   <div class="nav-icons">
+    <a class="nav-year" href="https://kickingkeys.github.io/2027-reads/" aria-label="2027 reading list">2027</a>
     <a href="https://x.com/kickingkeys" target="_blank" rel="noopener" aria-label="X">
       <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
     </a>
@@ -551,8 +553,8 @@
 </div>
 
 <script>
-const monthNames = ['January','February','March','April','May','June','July','August','September','October','November','December','January 2027'];
-const monthAbbr = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec','Jan ’27'];
+const monthNames = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+const monthAbbr = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 
 const data = {
   0: [
@@ -911,9 +913,6 @@ const data = {
     {t:"On why horses stopped working (Kamil Kovar)", u:"https://kamilkovar.substack.com/p/on-why-horses-stopped-working"},
     {t:"Beating Neural Nets with Code (Jiayi Weng)", u:"https://trinkle23897.github.io/beating-neural-nets/"},
     {t:"What Do People Do All Day? (Bryan Cantrill)", u:"https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/"},
-  ],
-  12: [
-    {t:"100% organic artesian advertising (Raphael Dixon)", u:"https://raphdixon.substack.com/p/100-organic-artesian-advertising"},
   ]
 };
 
